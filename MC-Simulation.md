@@ -1,0 +1,1 @@
+Simulation is based on the Virtual Monte Carlo (VMC) interface and can use Geant3 or Geant4 transport engines with TGeoManager navigation provided by [ROOT](http://root.cern.ch/drupal/).

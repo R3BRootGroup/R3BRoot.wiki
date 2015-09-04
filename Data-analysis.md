@@ -1,0 +1,1 @@
+R3BRoot can be applied for the experimental data analysis by using basic functionality and features provided by the FairRoot framework. Unpackers and data classes for R3B-specific detectors have to be implemented on the R3BRoot side. Short description together with a HowTo is provided [here](https://github.com/FairRootGroup/FairRoot/wiki/Experimental-data-analysis).
