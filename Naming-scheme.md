@@ -7,7 +7,9 @@ Except some special cases, second part of class name shows to which detector it 
 We define 3 major data levels, which can be extended on demand:
 
 MAPPED-level: Mapped data (e.g. plane, bar, pm), no calibration applied
+
 CAL-level: Fully calibrated
+
 HIT-level: Physical quantities in cm, ns, MeV
 
 Naming scheme:
