@@ -11,7 +11,7 @@ As an example for creating reader for a detector, you can use r3bsource/R3BNeula
 
 ## Create data structure
 
-Output data is to be stored in R3B$Det_Name$MappedItem class deriving from TObject and placed into corresponding subdirectory of r3bdata folder. For more details, you can have a look at the corresponding tutorial from R3BRoot Workshop.
+Output data is to be stored in R3B$Det_Name$MappedData class deriving from TObject and placed into corresponding subdirectory of r3bdata folder.
 
 ## Example implementation
 
