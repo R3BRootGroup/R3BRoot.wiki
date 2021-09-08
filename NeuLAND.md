@@ -1,1 +1,0 @@
-This section describes the Simulation and Data analysis of NeuLAND in R3B.
