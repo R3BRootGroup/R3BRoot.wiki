@@ -39,6 +39,10 @@ To be able to have auto-completion of R3BRoot with VSCode follow these steps:
         }
     ],
     "version": 4
-}```
+}
+```
 
-In the "includePath" you should add the directories and then add /** to add all of the files inside it.
+In the "includePath" you should add the directories and then add /** to add all of the files inside it. It should look something like this:
+
+![Screenshot from 2022-04-21 20-18-08](https://user-images.githubusercontent.com/63201820/164527211-00c40542-a0a1-4dad-afc6-0956d9921732.png)
+
