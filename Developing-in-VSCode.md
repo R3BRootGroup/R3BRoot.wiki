@@ -1,10 +1,10 @@
 ## VSCode development
 
-VSCode is an IDE to develop code and a good option if you want to work with R3BRoot. This allows to edit multiple directories at the same time,[compare files](https://www.meziantou.net/comparing-files-using-visual-studio-code.htm), use its [integrated terminal](https://code.visualstudio.com/docs/editor/integrated-terminal), [ssh tunneling](https://code.visualstudio.com/docs/remote/ssh), and much more.
+VSCode is an IDE to develop code and a good option if you want to work with R3BRoot. This allows to edit multiple directories at the same time, [compare files](https://www.meziantou.net/comparing-files-using-visual-studio-code.htm), use its [integrated terminal](https://code.visualstudio.com/docs/editor/integrated-terminal), [ssh tunneling](https://code.visualstudio.com/docs/remote/ssh), and much more.
 
 This is a free software that can be download for Windows, Mac OS and some Linux based systems (e.g. Ubuntu, Fedora) [download here](https://code.visualstudio.com/Download).
 
-You can see how to get started [here](https://code.visualstudio.com/docs/getstarted/introvideos).
+You check how to get started [here](https://code.visualstudio.com/docs/getstarted/introvideos).
 
 ### Recommended extensions
 * Better C++ Syntax
