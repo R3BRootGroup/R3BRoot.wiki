@@ -14,7 +14,7 @@ You check how to get started [here](https://code.visualstudio.com/docs/getstarte
 
 ### Autocompletion in R3BRoot with .json file
 
-To be able to have auto-completion of R3B with VSCode follow these steps:
+To be able to have auto-completion of R3BRoot with VSCode follow these steps:
 
 1. Open the _Command Pallete_ (Ctrl+Alt+P), and write "json", select the option "Edit Configurations (JSON). This will create a file called _c_cpp_properties.json_ in the .vscode directory.
 2. In this .json file you should change the "includePath" to add the paths for **FairRoot, FairSoft and R3BRoot**. Example of how it could look:
