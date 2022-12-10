@@ -38,6 +38,16 @@ Check if an up-to-date version is already installed and active: `python --versio
 - Install from source via [`pyenv`](https://github.com/pyenv/pyenv) and [`pyenv-virtualenv`](https://github.com/pyenv/pyenv-virtualenv). Installing would look like `PYTHON_CFLAGS=-fPIC PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install 3.9.6`
 
 ### A modern code editor
+```
+The neutrality of this section is disputed. Comment Philipp:
+```
+In my opinion, there are both upsides and downsides of using an IDE instead of a text editor. 
+While a well-configured IDE can save time in the long run, configuring an IDE can also be time-consuming. 
+Plenty of R3BRoot users use Visual Studio Code, but plenty also use vim or emacs or other plain text editors with syntax highlighting.
+If you are proficient in a text editor, to keep using it may be the correct choice. 
+```
+End Comment Philipp.
+```
 
 Do *not* use `vim` or some other plain text editor. It is much easier to use an IDE that understands what is going on and can help you code and provide automation.
 
@@ -57,6 +67,8 @@ git config --global user.name "Your Name"
 git config --global user.email your.name@instituion.com
 git config --global pull.ff only
 ```
+
+(**Do not run this on the land account. In fact, do not use the land account outside beam times. See https://wiki.r3b-nustar.de/misc/git .**)
 
 See the GitHub documentation for [Generating a new SSH key](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and [Adding a new SSH key to your GitHub account](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account).
 
@@ -93,7 +105,7 @@ First, get the latest `dev` version of R3BRoot. Currently, you also need another
 ```bash
 git clone -b dev git@github.com:R3BRootGroup/R3BRoot.git
 cd R3BRoot
-git cline -b dev git@github.com:R3BRootGroup/macros.git
+git clone -b dev git@github.com:R3BRootGroup/macros.git
 ```
 
 You should fork R3BRoot on GitHub and add this remote code location:
