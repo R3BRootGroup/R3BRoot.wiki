@@ -31,6 +31,8 @@ The output of the calibration.
 
 <I>For a single crystal for IPhos, which is read out with dual range preamplifiers, there are two Mapped entries. If TOT was enabled, this will result in four entries in the cal level: ``{HIGH_GAIN, LOW_GAIN} x {AMPLITUDE, TOT}``. TOT entries will have set N_f and N_s to NAN. </I>
 
+**Alternative concept**: <i>TOT is stored with in the same entry. In that case, the key stays (CrystalId, Range). There are three fields for energy: fEnAmp, fEnTot and fEn. The last one is fEnAmp iff fEnAmp is valid and fEnTot otherwise.</i>
+
 ## R3BCalifaCrystalCal2Cluster 
 This is the clustering algorithm. 
 
