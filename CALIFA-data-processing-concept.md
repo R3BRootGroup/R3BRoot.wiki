@@ -4,7 +4,7 @@
 
 This is an overview of the relevant classes for CALIFA data analysis and simulation and how they interact with each other. 
 
-_Stuff in italics is planned (by Philipp and their cabal)._
+**Stuff in italics is planned (by Philipp and their cabal). This is a proposal only and does not reflect collaboration consensus.**
 
 The definition of the container classes is over [here](https://github.com/R3BRootGroup/R3BRoot/tree/dev/r3bdata/califaData). The stages for experiment data are Mapped, CrystalCal and Cluster (formerly Hit). 
 
