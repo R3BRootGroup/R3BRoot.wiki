@@ -1,0 +1,1 @@
+# Usage of the magnetic field and basic description of the classes
